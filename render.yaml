@@ -1,0 +1,14 @@
+services:
+  - type: web
+    name: godot-multiplayer-server
+    env: node
+    plan: free  # 🔥 FREE TIER!
+    buildCommand: npm install
+    startCommand: npm start
+    envVars:
+      - key: NODE_ENV
+        value: production
+      - key: PORT
+        value: 10000  # Render usa porta 10000 di default
+    healthCheckPath: /status
+    autoDeploy: true

@@ -1,0 +1,44 @@
+# NODE.JS
+node_modules/
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+
+# ENVIRONMENT VARIABLES
+.env
+.env.local
+.env.*.local
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+*~
+
+# OS
+.DS_Store
+Thumbs.db
+Desktop.ini
+
+# LOGS
+logs/
+*.log
+
+# RUNTIME DATA
+*.pid
+*.seed
+*.pid.lock
+
+# TEST COVERAGE
+coverage/
+.nyc_output/
+
+# BUILD OUTPUT
+dist/
+build/
+out/
+
+# TEMPORARY FILES
+tmp/
+temp/
